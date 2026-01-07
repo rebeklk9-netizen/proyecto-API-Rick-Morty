@@ -1,0 +1,114 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  background: #d4b896;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #8b4513;
+  font-size: 28px;
+  margin: 0;
+}
+
+header p {
+  color: #a0522d;
+  font-size: 16px;
+  margin: 10px 0 0 0;
+}
+
+/* Buscador */
+.search-container {
+  margin-bottom: 30px;
+}
+
+.search-container input {
+  padding: 10px;
+  width: 250px;
+  font-size: 14px;
+  border: 1px solid #8b4513;
+  margin-right: 10px;
+}
+
+.search-container button {
+  padding: 10px 20px;
+  font-size: 14px;
+  background-color: #8b4513;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background-color: #a0522d;
+}
+
+/* Loading */
+.loading {
+  color: #8b4513;
+  font-size: 18px;
+  margin: 20px;
+}
+
+/* Grid de personajes */
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  padding: 15px;
+  border: 2px solid #8b4513;
+}
+
+.card img {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #8b4513;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0;
+  text-align: left;
+}
+
+.card p strong {
+  color: #8b4513;
+}
+
+/* Sin resultados */
+.no-results {
+  color: #8b4513;
+  font-size: 18px;
+  margin: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-container input {
+    width: 180px;
+  }
+  
+  .characters-grid {
+    grid-template-columns: 1fr;
+  }
+}
